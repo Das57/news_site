@@ -1,0 +1,68 @@
+.posts {
+  flex: 1;
+  padding: 3rem 0;
+  background-color: #fafafa;
+}
+
+.posts__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.posts__header {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.posts__count {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #666;
+  letter-spacing: 0.5px;
+}
+
+.posts__count span {
+  color: #ff6b35;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.posts__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.posts__loading {
+  text-align: center;
+  font-size: 1rem;
+  color: #666;
+  padding: 4rem 0;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.posts__error {
+  text-align: center;
+  font-size: 1rem;
+  color: #d94e1f;
+  padding: 2rem;
+  background: white;
+  border-radius: 2px;
+  border-left: 4px solid #ff6b35;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .posts {
+    padding: 1.5rem 0;
+  }
+
+  .posts__grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
